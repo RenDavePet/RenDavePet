@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 **Hey, I'm Dave Renault**
+I'm a young developer navigating the AI world, building cool stuff, and always learning.
 
-<!--
-**RenDavePet/RenDavePet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔧 What I Do
 
-Here are some ideas to get you started:
+- **Python:** Scripting, automation, and data projects.
+- **Web Development:** Side projects, full-stack experiments, and occasional freelance work.
+- **Embedded Systems:** Arduino projects, IoT, and hardware tinkering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 My Approach
+
+I love diving into new technologies and solving problems. 
+
+I’m not tied to any specific stack. If the project is interesting and the wage is fair, I’m in !
