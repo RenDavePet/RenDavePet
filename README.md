@@ -12,3 +12,9 @@ I'm a young developer navigating the AI world, building cool stuff, and always l
 I love diving into new technologies and solving problems. 
 
 I’m not tied to any specific stack. If the project is interesting and the wage is fair, I’m in !
+
+## 🤝 Testimonials
+
+> *"Working with Dave was a great experience. He understood our requirements quickly and delivered a website we're genuinely happy with."*
+
+— CEO of Into-Tacs 
